@@ -1,253 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>blamebebe.dev</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<link rel="icon" type="image/png" href="favicon.png">
-
-<style>
-:root{
-    --bg:#0b1120;
-    --card:#111827;
-    --text:#f8fafc;
-    --muted:#94a3b8;
-    --accent:#18d6e6;
-}
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-body{
-    font-family:'Inter',sans-serif;
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    padding:2rem;
-
-    background:
-        radial-gradient(circle at top left,#0f2f38 0%,transparent 40%),
-        radial-gradient(circle at bottom right,#08232a 0%,transparent 40%),
-        #020617;
-
-    color:var(--text);
-}
-
-.container{
-    width:100%;
-    max-width:850px;
-}
-
-.logo{
-    text-align:center;
-    margin-bottom:2rem;
-}
-
-.logo img{
-    width:220px;
-    max-width:70vw;
-    height:auto;
-
-    filter:
-        drop-shadow(0 0 10px rgba(24,214,230,.20))
-        drop-shadow(0 0 20px rgba(24,214,230,.15));
-}
-
-.card{
-    background:rgba(17,24,39,.8);
-    border:1px solid rgba(255,255,255,.08);
-    border-radius:24px;
-    padding:3rem;
-    backdrop-filter:blur(12px);
-}
-
-.badge{
-    display:inline-block;
-    padding:.5rem .9rem;
-    border-radius:999px;
-    background:rgba(24,214,230,.15);
-    color:var(--accent);
-    font-size:.9rem;
-    margin-bottom:1.5rem;
-}
-
-h1{
-    font-size:2rem;
-    margin-bottom:1rem;
-}
-
-p{
-    color:var(--muted);
-    line-height:1.8;
-}
-
-.terminal{
-    margin:2rem 0;
-    background:#020617;
-    border-radius:16px;
-    border:1px solid rgba(255,255,255,.08);
-    overflow:hidden;
-}
-
-.terminal-header{
-    padding:.8rem 1rem;
-    border-bottom:1px solid rgba(255,255,255,.08);
-    color:#64748b;
-    font-size:.85rem;
-}
-
-.terminal-body{
-    padding:1.2rem;
-    font-family:monospace;
-    line-height:1.8;
-}
-
-.prompt{
-    color:#4ade80;
-}
-
-.output{
-    color:#cbd5e1;
-}
-
-.links{
-    display:flex;
-    gap:1rem;
-    flex-wrap:wrap;
-}
-
-.links a{
-    text-decoration:none;
-    color:white;
-    padding:.9rem 1.2rem;
-    border-radius:12px;
-    border:1px solid rgba(255,255,255,.1);
-    transition:.2s;
-}
-
-.links a:hover{
-    transform:translateY(-2px);
-    border-color:var(--accent);
-
-    box-shadow:
-        0 0 12px rgba(24,214,230,.25);
-}
-
-.footer{
-    margin-top:2rem;
-    color:#64748b;
-    font-size:.9rem;
-}
-
-@media(max-width:768px){
-
-    .card{
-        padding:2rem;
-    }
-
-    .logo img{
-        width:180px;
-    }
-
-    h1{
-        font-size:1.7rem;
-    }
-}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manos Kordas | BlameBebe</title>
+<meta name="description" content="Manos Kordas is a full-stack software engineer working with Angular, Java and databases. If it breaks, blame Bebe.">
+<link rel="canonical" href="https://blamebebe.dev/">
+<meta name="theme-color" content="#08090a">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://blamebebe.dev/">
+<meta property="og:title" content="Manos Kordas | BlameBebe">
+<meta property="og:description" content="Full-stack software engineer. If it breaks, blame me.">
+<meta property="og:image" content="https://blamebebe.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/touch-icon.png">
+<link rel="preload" href="assets/mona.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Manos Kordas","alternateName":"BlameBebe","url":"https://blamebebe.dev/","jobTitle":"Software Engineer","worksFor":{"@type":"Organization","name":"Betsson"},"knowsAbout":["Angular","TypeScript","Java","SQL"],"sameAs":["https://github.com/BlameBebe","https://gr.linkedin.com/in/manos-kordas"]}
+</script>
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="container">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="372 88 790 824">
+    <path class="l" d="M445 98C426 130 420 165 426 192C444 275 590 322 750 335V521L731 544L750 565V897L491 719V379L567 401V500H672V416C520 375 382 310 382 212C382 165 407 124 445 98ZM567 583V674L670 741V583Z"/>
+    <path class="r" d="M1088 97C1108 130 1116 165 1111 192C1090 275 944 322 784 338V903L1050 716V567L1023 544L1050 519V379L969 404V500H867V416C1014 375 1151 305 1151 207C1151 163 1124 120 1088 97ZM867 583H969V674L867 741Z"/>
+  </symbol>
+</svg>
 
-    <div class="logo">
-        <img src="logo.png" alt="BlameBebe Logo">
+<header class="top">
+  <a class="brand" href="#main" aria-label="BlameBebe, back to top">
+    <svg aria-hidden="true"><use href="#mark"/></svg><span>Blame<b>Bebe</b></span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#stack">Stack</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="blame" type="button" aria-pressed="false"><i></i>Blame mode</button>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <svg class="poster" aria-hidden="true"><use href="#mark"/></svg>
+    <canvas aria-hidden="true"></canvas>
+    <div class="say">
+      <a class="from" id="from" href="#work" hidden></a>
+      <h1>If it breaks, blame&nbsp;me.</h1>
+      <p>I’m Manos Kordas, a full-stack software engineer. I build for the web with Angular, Java and SQL, and I put my name on what I ship.</p>
+      <div class="go">
+        <a class="btn" href="#work">See the work</a>
+        <a class="txt" href="#contact">Get in touch</a>
+      </div>
+      <p class="why">This logo used to be a flat PNG. Now it’s geometry, lit like a car in a studio.</p>
     </div>
+  </section>
 
-    <div class="card">
-
-        <div class="badge">
-            🚧 Portfolio under construction
-        </div>
-
-        <h1>Hi, I'm Manos Kordas.</h1>
-
-        <p>
-            Full Stack Developer focused on Java and Angular.
-            A new portfolio is currently being built.
-        </p>
-
-        <div class="terminal">
-            <div class="terminal-header">
-                ~/blamebebe.dev
-            </div>
-
-            <div class="terminal-body">
-
-                <div>
-                    <span class="prompt">$ whoami</span>
-                </div>
-
-                <div class="output">
-                    Manos "Bebe" Kordas
-                </div>
-
-                <br>
-
-                <div>
-                    <span class="prompt">$ portfolio status</span>
-                </div>
-
-                <div class="output">
-                    Building...
-                </div>
-
-                <br>
-
-                <div>
-                    <span class="prompt">$ expected_release</span>
-                </div>
-
-                <div class="output">
-                    soon™
-                </div>
-
-            </div>
-        </div>
-
-        <div class="links">
-
-            <a href="https://github.com/BlameBebe"
-               target="_blank"
-               rel="noopener noreferrer">
-                GitHub
-            </a>
-
-            <a href="https://gr.linkedin.com/in/manos-kordas"
-               target="_blank"
-               rel="noopener noreferrer">
-                LinkedIn
-            </a>
-
-        </div>
-
-        <div class="footer">
-            If something breaks, blame Bebe.
-        </div>
-
+  <section class="work" id="work">
+    <div class="head">
+      <h2>Max Vision Auto&nbsp;Detailing</h2>
+      <p>A website for a car and motorcycle detailing studio in Alimos, Greece. Their footage does the selling. The site gets out of its way, then makes the next step obvious.</p>
     </div>
+    <a class="stage" href="https://maxvision.gr/" target="_blank" rel="noopener" aria-label="Visit maxvision.gr (opens in a new tab)">
+      <img class="desk" src="assets/maxvision-desktop.webp" width="2160" height="1350" alt="Max Vision home page: a red brake caliper filling the screen behind the navigation" loading="lazy">
+      <img class="phone" src="assets/maxvision-phone.webp" width="780" height="1688" alt="Max Vision services on a phone" loading="lazy">
+    </a>
+    <div class="facts">
+      <dl>
+        <div><dt>What it does</dt><dd>Five services, each with its own page, and contact details in every footer</dd></div>
+        <div><dt>Languages</dt><dd>Greek and English</dd></div>
+        <div><dt>Built with</dt><dd>HTML, CSS, JavaScript and Bootstrap</dd></div>
+      </dl>
+      <a class="btn" href="https://maxvision.gr/" target="_blank" rel="noopener">Visit maxvision.gr</a>
+    </div>
+    <p class="why">Captured from the live site, on the orange from their logo.</p>
+  </section>
 
-</div>
+  <section class="stack" id="stack">
+    <div class="head">
+      <h2>One button, all the way&nbsp;down</h2>
+      <p>Full stack means owning the whole trip, from the click to the row it writes. Press the button and follow it.</p>
+    </div>
+    <div class="trip" id="trip">
+      <form class="ui">
+        <label for="svc">Service</label>
+        <select id="svc">
+          <option>Ceramic coating</option>
+          <option>Polishing</option>
+          <option>Interior care</option>
+          <option>PPF installation</option>
+        </select>
+        <button class="btn" type="submit">Book it</button>
+        <p id="result" role="status">Nothing booked yet.</p>
+      </form>
+      <ol>
+        <li><h3>Angular</h3><p>Takes the click</p>
+<pre tabindex="0" aria-label="Angular code"><code><span>book(service: string) {</span><span class="hot">  this.http.post&lt;Booking&gt;(</span><span class="hot">    '/api/bookings', { service }</span><span>  ).subscribe(b =&gt; this.booking.set(b));</span><span>}</span></code></pre></li>
+        <li><h3>Java</h3><p>Makes the decision</p>
+<pre tabindex="0" aria-label="Java code"><code><span>@PostMapping("/api/bookings")</span><span>Booking create(</span><span>    @RequestBody BookingRequest r) {</span><span class="hot">  return bookings.save(</span><span class="hot">    new Booking(r.service()));</span><span>}</span></code></pre></li>
+        <li><h3>SQL</h3><p>Remembers it</p>
+<pre tabindex="0" aria-label="SQL code"><code><span class="hot">insert into booking (service)</span><span class="hot">values ('<em id="val">Ceramic coating</em>')</span><span>returning id, service;</span></code></pre></li>
+      </ol>
+    </div>
+    <p class="note">A simulation that runs in your browser. Nothing is sent or stored.</p>
+    <p class="why">The fastest way to explain full stack was to let you click it.</p>
+  </section>
 
+  <section class="about" id="about">
+    <h2>By day, Betsson. By&nbsp;name,&nbsp;Bebe.</h2>
+    <div class="cols">
+      <p>I’m a software engineer at Betsson, where I write mostly Angular. Java and databases are the other half of what I do, so I’m comfortable following a problem past the API and fixing it where it lives.</p>
+      <p>Developers have a command called <code>git blame</code>. It shows who wrote every line. Most people hope it points at someone else. My nickname is Bebe, so on my projects the answer is easy.</p>
+    </div>
+    <div class="sig">
+      <p>Every site I build carries this in the footer. If you clicked it to get here, now you know who to blame.</p>
+      <div class="plate"><span>Site by</span><svg viewBox="372 88 790 824" aria-hidden="true"><path d="M445 98C426 130 420 165 426 192C444 275 590 322 750 335V521L731 544L750 565V897L491 719V379L567 401V500H672V416C520 375 382 310 382 212C382 165 407 124 445 98ZM567 583V674L670 741V583Z"/><path d="M1088 97C1108 130 1116 165 1111 192C1090 275 944 322 784 338V903L1050 716V567L1023 544L1050 519V379L969 404V500H867V416C1014 375 1151 305 1151 207C1151 163 1124 120 1088 97ZM867 583H969V674L867 741Z"/></svg><strong>Blame<b>Bebe</b></strong></div>
+    </div>
+    <p class="why">Accountability, but make it a logo.</p>
+  </section>
+
+  <section class="contact" id="contact">
+    <svg class="big" aria-hidden="true"><use href="#mark"/></svg>
+    <h2>Need something built? Blame&nbsp;me early.</h2>
+    <p>Tell me what you’re making and where it’s stuck, and I’ll tell you how I’d build it.</p>
+    <div class="go">
+      <a class="btn" href="https://gr.linkedin.com/in/manos-kordas" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <a class="txt" href="https://github.com/BlameBebe" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="why">Cyan because half the bull is.</p>
+    <footer><span>© <span id="yr">2026</span> Manos Kordas</span><a href="#main">Back to top</a></footer>
+  </section>
+</main>
+<script src="main.js" type="module"></script>
 </body>
 </html>
